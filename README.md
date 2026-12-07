@@ -2,6 +2,16 @@
 
 Homebrew packages maintained by https://github.com/campfireshuffle.
 
+## clowder
+
+Pair your machines into a private group over tailcat. macOS and Linux:
+
+```sh
+brew install campfireshuffle/tap/clowder
+```
+
+[See how it works](https://github.com/campfireshuffle/clowder).
+
 ## Vinny
 
 Install Vinny with one fully qualified command. Homebrew trusts only this cask, not the entire third-party tap:
