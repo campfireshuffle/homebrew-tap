@@ -4,13 +4,13 @@ Homebrew packages maintained by https://github.com/campfireshuffle.
 
 ## clowder
 
-Pair your machines into a private group over tailcat. macOS and Linux:
+Pair your machines into a private group over tailcat. It installs on macOS and Linux:
 
 ```sh
 brew install campfireshuffle/tap/clowder
 ```
 
-[See how it works](https://github.com/campfireshuffle/clowder).
+[Read how it works](https://github.com/campfireshuffle/clowder).
 
 ## Vinny
 
