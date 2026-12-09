@@ -12,6 +12,17 @@ brew install campfireshuffle/tap/clowder
 
 [Read how it works](https://github.com/campfireshuffle/clowder).
 
+## CoatCheck
+
+Sign in to your MCP servers once on your Mac, then use them from any agent harness through a local URL:
+
+```sh
+brew install campfireshuffle/tap/coatcheck
+brew services start coatcheck
+```
+
+[Read how it works](https://github.com/campfireshuffle/coatcheck).
+
 ## Vinny
 
 Install Vinny with one fully qualified command. Homebrew trusts only this cask, not the entire third-party tap:
