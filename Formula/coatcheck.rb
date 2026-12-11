@@ -5,20 +5,20 @@
 class Coatcheck < Formula
   desc "Sign in to MCP servers once and use them from every agent harness"
   homepage "https://github.com/campfireshuffle/coatcheck"
-  version "0.2.1"
+  version "0.2.2"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/campfireshuffle/coatcheck/releases/download/v0.2.1/coatcheck_0.2.1_darwin_amd64.tar.gz"
-    sha256 "07f164e5c10c8714bc6d90f0f2776fe0452b4aca73e53ec58c7188f31f3a5ffe"
+    url "https://github.com/campfireshuffle/coatcheck/releases/download/v0.2.2/coatcheck_0.2.2_darwin_amd64.tar.gz"
+    sha256 "17212db7d86daa8a9ab1efb845be75141b7cf3de07c291549f39849f294d64ff"
 
     define_method(:install) do
       bin.install "coatcheck"
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/campfireshuffle/coatcheck/releases/download/v0.2.1/coatcheck_0.2.1_darwin_arm64.tar.gz"
-    sha256 "765a249701a1d5901add7a8fdc8cb2b9a4d8606f03d47679e6b7317b87d1ec99"
+    url "https://github.com/campfireshuffle/coatcheck/releases/download/v0.2.2/coatcheck_0.2.2_darwin_arm64.tar.gz"
+    sha256 "be8b5ed9ca6f136a4d63c1bfc4c0267dcf012338473c2ef673f7ad617f71fbc0"
 
     define_method(:install) do
       bin.install "coatcheck"
@@ -33,6 +33,6 @@ class Coatcheck < Formula
   end
 
   test do
-    system "#{bin}/coatcheck", "version"
+    system "#{bin}/coatcheck", "--version"
   end
 end
