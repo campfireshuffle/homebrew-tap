@@ -5,21 +5,21 @@
 class NomDeGit < Formula
   desc "Use one GitHub account per folder for git and gh"
   homepage "https://github.com/campfireshuffle/nom-de-git"
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/campfireshuffle/nom-de-git/releases/download/v0.1.1/nom-de-git_0.1.1_darwin_amd64.tar.gz"
-      sha256 "b5064b4558ff3e8359b7b2c12b9ae4c83700f45f4a5e5967a41a1b16e51152e5"
+      url "https://github.com/campfireshuffle/nom-de-git/releases/download/v0.2.0/nom-de-git_0.2.0_darwin_amd64.tar.gz"
+      sha256 "d05b88ce825cb877dac703ca4f3bc1fd8c226a44fc058080ec00d75fecdeedcc"
 
       define_method(:install) do
         bin.install "ndg"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/campfireshuffle/nom-de-git/releases/download/v0.1.1/nom-de-git_0.1.1_darwin_arm64.tar.gz"
-      sha256 "f64b97c23bdf8a9d4688a31a7a72c533616c7ee9460099063e9fe48b6d6930ba"
+      url "https://github.com/campfireshuffle/nom-de-git/releases/download/v0.2.0/nom-de-git_0.2.0_darwin_arm64.tar.gz"
+      sha256 "5a47e974f23c26149f272fcb9d17720a33d64cd35eda2b27cd9e3a99abd86b29"
 
       define_method(:install) do
         bin.install "ndg"
@@ -29,15 +29,15 @@ class NomDeGit < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/campfireshuffle/nom-de-git/releases/download/v0.1.1/nom-de-git_0.1.1_linux_amd64.tar.gz"
-      sha256 "c4a3115c8903a7e04e019f1052967af9ee223ed4b364c132b815c46e4e3878ed"
+      url "https://github.com/campfireshuffle/nom-de-git/releases/download/v0.2.0/nom-de-git_0.2.0_linux_amd64.tar.gz"
+      sha256 "5d1a6f747344113ee733612209bb7716ffb02f682e0a937696d39a6415b75630"
       define_method(:install) do
         bin.install "ndg"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/campfireshuffle/nom-de-git/releases/download/v0.1.1/nom-de-git_0.1.1_linux_arm64.tar.gz"
-      sha256 "b4deee0ba01c69c5004eefac34c409a4832565f872f9b66422193432e3f34c71"
+      url "https://github.com/campfireshuffle/nom-de-git/releases/download/v0.2.0/nom-de-git_0.2.0_linux_arm64.tar.gz"
+      sha256 "7dc0ce32ca40a794d61d6cd7a3a7b611800e9c5766e6dde4fd351e8bebaa54e7"
       define_method(:install) do
         bin.install "ndg"
       end
